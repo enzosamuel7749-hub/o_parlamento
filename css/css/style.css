@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+}
+
+
+header {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(41, 47, 20);
+    height: 5vw;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+}
+.logo {
+    width: 5%;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.logo:hover {
+    transform: scale(1.2);
+}
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 1vw;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block   
+}
+a:hover {
+    color: rgb(197, 173, 142);
+    transform: scale(1.2);
+}
+.parlamento img {
+    display: flex;
+    width: 1px;
+    flex: 3;    
+}
+.parlamento {
+    display: flex;
+    justify-content: flex-start;
+    flex: 7;
+}
+.parlamento div {
+    display: flex;
+    flex-direction: column;
+    gap: 7vw;
+    align-items: center;
+    justify-content: center;
+}
+.parlamento h2 {
+    font-size: 1.2vw;
+    color: rgb(94, 90, 90);
+}
+h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: 4vw;
+    margin-left: 1vw;
+}
+h1 span {
+    color: rgb(120, 97, 38);
+}
+
+.contexto {
+    background-image: url(/img/fundo_2.png);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.contexto h2 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: 6vw;
+    color: white;
+    font-weight: 500;
+}
+.texto-context {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10vh;
+}
+.texto-context p span {
+    font-size: 6vw;
+    font-family: 'Geologica', sans-serif;
+}
+.texto-context p {
+    font-size: 1.5vw;
+    font-family: 'Geologica', sans-serif;
+    text-align: justify;
+    width: 40vw;
+}
+.contexto img {
+    width: 40%;
+    transition: transform 0.3s ease;
+}
+.contexto img:hover {
+    transform: rotate(3deg);
+}
+.assembleia {
+    background: url(/img/fundo.png) no-repeat center / cover;
+    width: 100%;
+    border-top: 2rem black solid;
+    height: 70vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 6vw;
+}
+.topo-assemble h2 {
+    font-family: 'Cinzel', serif;
+    color: White;
+    font-weight: 300;   
+    font-size: 5vw;
+    display: flex;
+
+}
+.divisao {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10vw;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.topo-assemble {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2vw;
+    margin-left: 2vw;
+}
+.texto-assemble {
+    font-size: 1.5vw;
+    font-family: 'Geologica', sans-serif;
+    text-align: justify;
+    width: 40vw;
+}
+.texto-assemble span {
+    font-size: 5vw;
+}
+.assembleia img {
+    width: 30vw;
+    max-width: 120%;
+    transition: transform 0.4s ease;
+}
+.assembleia img:hover {
+    transform: scale(1.2);
+}
+
+.constituicao {
+    background: url(/img/img_4_fundo.png) center / cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 110vh;
+    justify-content: center;
+    border: 1px solid black;
+    gap: 4vw;
+}
+.constituicao h2 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: 6vw;
+    color: white;
+    font-weight: 300;
+    margin-top: 2vw;
+}
+.texto-constitui {
+    font-size: 0.9vw;
+    font-family: 'Geologica', sans-serif;
+    margin-left: 8vw;
+    margin-top:7vw;
+    width: 19vw;
+    font-weight: 500;
+}
+.texto-constitui p {
+    text-align: justify;
+}
+.container-livro {
+    background: url(/img/livroaberto.png)  no-repeat center / cover;
+    background-size: 100%;
+    width: 60vw;
+    height: 40vw;
+    display: flex;
+}
+article {
+    background: url(/img/imagem_madeira_4k_2160x4320.png) no-repeat center / cover;
+    height: 210vw;
+}
+.organizacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.organizacaotitulo {
+    display: flex;
+    justify-content: center;
+}
+.img-organizacao {
+    display: flex;
+    flex-direction: row;
+    gap: 10vw;
+}
+.img-organizacao img {
+    width: 35vw;
+    transition: transform 0.3s ease;
+}
+.img-organizacao img:hover {
+    transform: rotate(-6deg);
+}
+.pergaminho {
+    background: url(/img/papel_5.png) no-repeat center / cover;
+    background-size: 110%;
+    width: 30vw;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.pergaminho div {
+    font-size: 1.2vw;
+    width: 19vw;
+    text-align: justify;
+}
+.organizacao h2 {
+    font-family: 'Cinzel', serif;
+    color: White;
+    font-weight: 300;   
+    font-size: 5vw;
+    display: flex;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+}
+.funciona h2 {
+    font-family: 'Cinzel', serif;
+    color: White;
+    font-weight: 300;   
+    font-size: 4vw;
+    margin-bottom: 2vw;
+}
+.funciona {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8vw ;
+}
+.conteudo-funciona {
+    display: flex;
+    flex-direction: row;
+}
+.img-funciona img{
+    width: 40vw;
+    transition: transform 0.3s ease;
+}
+.img-funciona img:hover {
+    transform: rotate(8deg);
+}
+.texto-funciona {
+    background: url(/img/papel_5.png) no-repeat center / cover;
+    background-size: 50%;
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.texto-funciona p {
+    width: 18vw;
+    text-align: justify;
+    font-size: 1vw;
+    font-family: 'Geologica', sans-serif;
+}
+.relato h2 {
+    font-family: 'Cinzel', serif;
+    color: White;
+    font-weight: 300;   
+    font-size: 4vw;
+}
+.relato {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2vw;
+}
+.texto-relato {
+    background: url(/img/papel_5horizontal.png) no-repeat center / cover;
+    background-size: 100%;
+    width: 40vw;
+    height: 40vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.relato p {
+    text-align: justify;
+    width: 20vw;
+    font-size: 1vw;
+    font-family: 'Geologica', sans-serif;
+}
+.importancia h2 {
+    font-family: 'Cinzel', serif;
+    color: White;
+    font-weight: 300;   
+    font-size: 4vw;
+}
+.importancia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4vw;
+}
+.tituloimportancia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conteudo-importancia {
+    display: flex;
+    flex-direction: row;
+    gap: 5vw;
+}
+.img-importancia img {
+    width: 25vw;
+    transition: transform 0.3s ease;
+}
+.img-importancia img:hover {
+    transform: scale(1.2);
+}
+.texto-importancia {
+    background: url(/img/papel_5.png) no-repeat center / cover;
+    background-size: 100%;
+    width: 25vw;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.texto-importancia p {
+    text-align: justify;
+    width: 17vw;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;   
+    font-size: 0.7vw;
+}
+footer {
+    background-color: rgb(197, 173, 142);
+    height: 2vw;
+    text-align: justify;
+    width: 100%;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;   
+    font-size: 0.7vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
